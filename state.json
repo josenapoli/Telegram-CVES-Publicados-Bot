@@ -1,1310 +1,6 @@
 {
-  "last_run_timestamp": "2026-12-11T21:39:39.000",
+  "last_run_timestamp": "2026-12-12T11:40:23.000",
   "sent_cves": {
-    "CVE-2026-111521": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:10.820"
-    },
-    "CVE-2026-121526": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T22:17:10.970"
-    },
-    "CVE-2026-121527": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T22:17:11.113"
-    },
-    "CVE-2026-121528": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:11.250"
-    },
-    "CVE-2026-126144": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:11.400"
-    },
-    "CVE-2026-126145": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:11.580"
-    },
-    "CVE-2026-126146": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:11.720"
-    },
-    "CVE-2026-126147": {
-      "severity": "CRITICAL",
-      "published": "2026-11-11T22:17:11.880"
-    },
-    "CVE-2026-126148": {
-      "severity": "CRITICAL",
-      "published": "2026-11-11T22:17:12.010"
-    },
-    "CVE-2026-126149": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:12.137"
-    },
-    "CVE-2026-126150": {
-      "severity": "CRITICAL",
-      "published": "2026-11-11T22:17:12.543"
-    },
-    "CVE-2026-126151": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:12.720"
-    },
-    "CVE-2026-126152": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:12.877"
-    },
-    "CVE-2026-126153": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:13.050"
-    },
-    "CVE-2026-126154": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:13.190"
-    },
-    "CVE-2026-126155": {
-      "severity": "CRITICAL",
-      "published": "2026-11-11T22:17:13.323"
-    },
-    "CVE-2026-126156": {
-      "severity": "CRITICAL",
-      "published": "2026-11-11T22:17:13.450"
-    },
-    "CVE-2026-126157": {
-      "severity": "CRITICAL",
-      "published": "2026-11-11T22:17:13.587"
-    },
-    "CVE-2026-126158": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:13.723"
-    },
-    "CVE-2026-126159": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:13.857"
-    },
-    "CVE-2026-126160": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:13.990"
-    },
-    "CVE-2026-126161": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:14.123"
-    },
-    "CVE-2026-126162": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:14.270"
-    },
-    "CVE-2026-126163": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:14.403"
-    },
-    "CVE-2026-126164": {
-      "severity": "CRITICAL",
-      "published": "2026-11-11T22:17:14.537"
-    },
-    "CVE-2026-126165": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:14.673"
-    },
-    "CVE-2026-126166": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:14.803"
-    },
-    "CVE-2026-126167": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:14.940"
-    },
-    "CVE-2026-126168": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:15.067"
-    },
-    "CVE-2026-126169": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:15.200"
-    },
-    "CVE-2026-126170": {
-      "severity": "CRITICAL",
-      "published": "2026-11-11T22:17:15.340"
-    },
-    "CVE-2026-126171": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:15.500"
-    },
-    "CVE-2026-126175": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:15.747"
-    },
-    "CVE-2026-126176": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:15.950"
-    },
-    "CVE-2026-126177": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:16.157"
-    },
-    "CVE-2026-126178": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:16.370"
-    },
-    "CVE-2026-126179": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:16.587"
-    },
-    "CVE-2026-126180": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:16.813"
-    },
-    "CVE-2026-126181": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:16.987"
-    },
-    "CVE-2026-126182": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:17.133"
-    },
-    "CVE-2026-126183": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:17.330"
-    },
-    "CVE-2026-126184": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:17.603"
-    },
-    "CVE-2026-126185": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:17.830"
-    },
-    "CVE-2026-126211": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:18.100"
-    },
-    "CVE-2026-126212": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:18.263"
-    },
-    "CVE-2026-126213": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:18.457"
-    },
-    "CVE-2026-126214": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:18.663"
-    },
-    "CVE-2026-126215": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:18.860"
-    },
-    "CVE-2026-126216": {
-      "severity": "LOW",
-      "published": "2026-11-11T22:17:19.083"
-    },
-    "CVE-2026-126217": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:19.240"
-    },
-    "CVE-2026-126218": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:19.457"
-    },
-    "CVE-2026-126219": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:19.610"
-    },
-    "CVE-2026-126220": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:19.790"
-    },
-    "CVE-2026-126221": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:19.930"
-    },
-    "CVE-2026-126222": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:20.100"
-    },
-    "CVE-2026-126223": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:20.243"
-    },
-    "CVE-2026-126224": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:20.437"
-    },
-    "CVE-2026-126225": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:20.660"
-    },
-    "CVE-2026-126226": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:20.793"
-    },
-    "CVE-2026-126227": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:21.003"
-    },
-    "CVE-2026-126228": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:21.243"
-    },
-    "CVE-2026-126229": {
-      "severity": "CRITICAL",
-      "published": "2026-11-11T22:17:21.447"
-    },
-    "CVE-2026-126230": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:21.697"
-    },
-    "CVE-2026-126231": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:21.930"
-    },
-    "CVE-2026-126232": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:22.157"
-    },
-    "CVE-2026-126233": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:22.377"
-    },
-    "CVE-2026-126234": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:22.607"
-    },
-    "CVE-2026-126235": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:22.753"
-    },
-    "CVE-2026-126236": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:22.960"
-    },
-    "CVE-2026-126237": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:23.177"
-    },
-    "CVE-2026-126238": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:23.313"
-    },
-    "CVE-2026-126239": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:23.460"
-    },
-    "CVE-2026-126240": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:23.617"
-    },
-    "CVE-2026-126241": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:23.753"
-    },
-    "CVE-2026-126242": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:23.893"
-    },
-    "CVE-2026-126243": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:24.020"
-    },
-    "CVE-2026-126244": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:24.147"
-    },
-    "CVE-2026-126245": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:24.280"
-    },
-    "CVE-2026-126246": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:24.423"
-    },
-    "CVE-2026-126247": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:24.560"
-    },
-    "CVE-2026-126248": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:24.693"
-    },
-    "CVE-2026-126249": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:24.823"
-    },
-    "CVE-2026-126250": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:24.960"
-    },
-    "CVE-2026-126251": {
-      "severity": "CRITICAL",
-      "published": "2026-11-11T22:17:25.087"
-    },
-    "CVE-2026-126252": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:25.220"
-    },
-    "CVE-2026-126253": {
-      "severity": "CRITICAL",
-      "published": "2026-11-11T22:17:25.347"
-    },
-    "CVE-2026-126254": {
-      "severity": "CRITICAL",
-      "published": "2026-11-11T22:17:25.490"
-    },
-    "CVE-2026-126255": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:25.623"
-    },
-    "CVE-2026-126256": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:25.783"
-    },
-    "CVE-2026-126257": {
-      "severity": "CRITICAL",
-      "published": "2026-11-11T22:17:25.930"
-    },
-    "CVE-2026-126258": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:26.073"
-    },
-    "CVE-2026-126259": {
-      "severity": "CRITICAL",
-      "published": "2026-11-11T22:17:26.200"
-    },
-    "CVE-2026-126262": {
-      "severity": "CRITICAL",
-      "published": "2026-11-11T22:17:26.343"
-    },
-    "CVE-2026-126263": {
-      "severity": "CRITICAL",
-      "published": "2026-11-11T22:17:26.520"
-    },
-    "CVE-2026-126326": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T22:17:26.663"
-    },
-    "CVE-2026-126327": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T22:17:26.797"
-    },
-    "CVE-2026-126328": {
-      "severity": "LOW",
-      "published": "2026-11-11T22:17:26.950"
-    },
-    "CVE-2026-126331": {
-      "severity": "LOW",
-      "published": "2026-11-11T22:17:27.090"
-    },
-    "CVE-2026-126332": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T22:17:27.217"
-    },
-    "CVE-2026-65949": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:27.373"
-    },
-    "CVE-2026-65950": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T22:17:27.570"
-    },
-    "CVE-2026-65951": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T22:17:27.753"
-    },
-    "CVE-2026-65952": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T22:17:27.917"
-    },
-    "CVE-2026-65971": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:28.090"
-    },
-    "CVE-2026-67449": {
-      "severity": "CRITICAL",
-      "published": "2026-11-11T22:17:28.257"
-    },
-    "CVE-2026-67540": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T22:17:28.433"
-    },
-    "CVE-2026-67541": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:28.620"
-    },
-    "CVE-2026-67542": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:28.813"
-    },
-    "CVE-2026-67543": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:28.997"
-    },
-    "CVE-2026-67544": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:29.180"
-    },
-    "CVE-2026-67545": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:29.360"
-    },
-    "CVE-2026-67546": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:29.533"
-    },
-    "CVE-2026-67547": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:29.710"
-    },
-    "CVE-2026-67548": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:29.863"
-    },
-    "CVE-2026-68511": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T22:17:30.013"
-    },
-    "CVE-2026-68512": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T22:17:30.163"
-    },
-    "CVE-2026-68538": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:30.313"
-    },
-    "CVE-2026-68539": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:30.480"
-    },
-    "CVE-2026-68540": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:30.677"
-    },
-    "CVE-2026-81936": {
-      "severity": "HIGH",
-      "published": "2026-11-11T22:17:30.877"
-    },
-    "CVE-2026-125637": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:10.750"
-    },
-    "CVE-2026-126757": {
-      "severity": "LOW",
-      "published": "2026-11-11T23:17:11.040"
-    },
-    "CVE-2026-126758": {
-      "severity": "LOW",
-      "published": "2026-11-11T23:17:11.320"
-    },
-    "CVE-2026-126840": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:11.553"
-    },
-    "CVE-2026-126841": {
-      "severity": "LOW",
-      "published": "2026-11-11T23:17:11.703"
-    },
-    "CVE-2026-126842": {
-      "severity": "CRITICAL",
-      "published": "2026-11-11T23:17:11.860"
-    },
-    "CVE-2026-126843": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:12.000"
-    },
-    "CVE-2026-126844": {
-      "severity": "LOW",
-      "published": "2026-11-11T23:17:12.147"
-    },
-    "CVE-2026-126845": {
-      "severity": "LOW",
-      "published": "2026-11-11T23:17:12.277"
-    },
-    "CVE-2026-126846": {
-      "severity": "CRITICAL",
-      "published": "2026-11-11T23:17:12.403"
-    },
-    "CVE-2026-126847": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:12.527"
-    },
-    "CVE-2026-126848": {
-      "severity": "LOW",
-      "published": "2026-11-11T23:17:12.650"
-    },
-    "CVE-2026-126849": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:12.793"
-    },
-    "CVE-2026-126850": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T23:17:12.937"
-    },
-    "CVE-2026-126851": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:13.070"
-    },
-    "CVE-2026-126852": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:13.200"
-    },
-    "CVE-2026-126853": {
-      "severity": "LOW",
-      "published": "2026-11-11T23:17:13.327"
-    },
-    "CVE-2026-126854": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T23:17:13.473"
-    },
-    "CVE-2026-126855": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T23:17:13.610"
-    },
-    "CVE-2026-126856": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T23:17:13.747"
-    },
-    "CVE-2026-126857": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T23:17:13.883"
-    },
-    "CVE-2026-126858": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T23:17:14.010"
-    },
-    "CVE-2026-126859": {
-      "severity": "CRITICAL",
-      "published": "2026-11-11T23:17:14.153"
-    },
-    "CVE-2026-126860": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:14.287"
-    },
-    "CVE-2026-126861": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:14.423"
-    },
-    "CVE-2026-126862": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:14.553"
-    },
-    "CVE-2026-126863": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:14.687"
-    },
-    "CVE-2026-126864": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:14.820"
-    },
-    "CVE-2026-126865": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:14.960"
-    },
-    "CVE-2026-126866": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:15.103"
-    },
-    "CVE-2026-126867": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:15.230"
-    },
-    "CVE-2026-126868": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:15.363"
-    },
-    "CVE-2026-126869": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:15.517"
-    },
-    "CVE-2026-126870": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T23:17:15.647"
-    },
-    "CVE-2026-126871": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T23:17:15.780"
-    },
-    "CVE-2026-126872": {
-      "severity": "CRITICAL",
-      "published": "2026-11-11T23:17:15.907"
-    },
-    "CVE-2026-126873": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:16.040"
-    },
-    "CVE-2026-126874": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:16.163"
-    },
-    "CVE-2026-126875": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:16.310"
-    },
-    "CVE-2026-126876": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:16.450"
-    },
-    "CVE-2026-126877": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:16.580"
-    },
-    "CVE-2026-126878": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T23:17:16.723"
-    },
-    "CVE-2026-126879": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:16.860"
-    },
-    "CVE-2026-126880": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:17.007"
-    },
-    "CVE-2026-126881": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:17.137"
-    },
-    "CVE-2026-126882": {
-      "severity": "LOW",
-      "published": "2026-11-11T23:17:17.270"
-    },
-    "CVE-2026-126883": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:17.400"
-    },
-    "CVE-2026-126884": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T23:17:17.523"
-    },
-    "CVE-2026-126885": {
-      "severity": "CRITICAL",
-      "published": "2026-11-11T23:17:17.650"
-    },
-    "CVE-2026-126886": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:17.780"
-    },
-    "CVE-2026-126887": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:17.907"
-    },
-    "CVE-2026-126888": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:18.033"
-    },
-    "CVE-2026-126889": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:18.180"
-    },
-    "CVE-2026-126890": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:18.307"
-    },
-    "CVE-2026-126891": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T23:17:18.460"
-    },
-    "CVE-2026-126892": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:18.617"
-    },
-    "CVE-2026-126893": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:18.760"
-    },
-    "CVE-2026-126894": {
-      "severity": "LOW",
-      "published": "2026-11-11T23:17:18.890"
-    },
-    "CVE-2026-126895": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:19.020"
-    },
-    "CVE-2026-126896": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:19.170"
-    },
-    "CVE-2026-126897": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:19.307"
-    },
-    "CVE-2026-126898": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T23:17:19.450"
-    },
-    "CVE-2026-126899": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:19.600"
-    },
-    "CVE-2026-126900": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:19.730"
-    },
-    "CVE-2026-126901": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:19.857"
-    },
-    "CVE-2026-126902": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:20.000"
-    },
-    "CVE-2026-126903": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:20.133"
-    },
-    "CVE-2026-126904": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:20.273"
-    },
-    "CVE-2026-126905": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:20.403"
-    },
-    "CVE-2026-126906": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T23:17:20.553"
-    },
-    "CVE-2026-126907": {
-      "severity": "LOW",
-      "published": "2026-11-11T23:17:20.697"
-    },
-    "CVE-2026-126908": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:20.830"
-    },
-    "CVE-2026-126909": {
-      "severity": "CRITICAL",
-      "published": "2026-11-11T23:17:20.963"
-    },
-    "CVE-2026-126910": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:21.093"
-    },
-    "CVE-2026-126911": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:21.220"
-    },
-    "CVE-2026-126912": {
-      "severity": "CRITICAL",
-      "published": "2026-11-11T23:17:21.357"
-    },
-    "CVE-2026-126913": {
-      "severity": "LOW",
-      "published": "2026-11-11T23:17:21.513"
-    },
-    "CVE-2026-126914": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T23:17:21.660"
-    },
-    "CVE-2026-126915": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:21.800"
-    },
-    "CVE-2026-126916": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:21.950"
-    },
-    "CVE-2026-126917": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:22.107"
-    },
-    "CVE-2026-126918": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:22.267"
-    },
-    "CVE-2026-126919": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:22.397"
-    },
-    "CVE-2026-126920": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T23:17:22.527"
-    },
-    "CVE-2026-126921": {
-      "severity": "HIGH",
-      "published": "2026-11-11T23:17:22.663"
-    },
-    "CVE-2026-126922": {
-      "severity": "LOW",
-      "published": "2026-11-11T23:17:22.800"
-    },
-    "CVE-2026-126932": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T23:17:22.943"
-    },
-    "CVE-2026-126933": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T23:17:23.110"
-    },
-    "CVE-2026-126934": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T23:17:23.273"
-    },
-    "CVE-2026-126935": {
-      "severity": "MEDIUM",
-      "published": "2026-11-11T23:17:23.427"
-    },
-    "CVE-2026-68549": {
-      "severity": "LOW",
-      "published": "2026-11-11T23:17:23.780"
-    },
-    "CVE-2026-126759": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T00:17:14.527"
-    },
-    "CVE-2026-125785": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T01:17:11.003"
-    },
-    "CVE-2026-125786": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T01:17:11.150"
-    },
-    "CVE-2026-125787": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T01:17:11.297"
-    },
-    "CVE-2026-126673": {
-      "severity": "CRITICAL",
-      "published": "2026-11-12T01:17:11.457"
-    },
-    "CVE-2026-126785": {
-      "severity": "CRITICAL",
-      "published": "2026-11-12T01:17:11.603"
-    },
-    "CVE-2025-10935": {
-      "severity": "HIGH",
-      "published": "2026-11-12T03:17:08.107"
-    },
-    "CVE-2026-114556": {
-      "severity": "HIGH",
-      "published": "2026-11-12T03:17:08.277"
-    },
-    "CVE-2026-114558": {
-      "severity": "HIGH",
-      "published": "2026-11-12T03:17:08.417"
-    },
-    "CVE-2026-114559": {
-      "severity": "HIGH",
-      "published": "2026-11-12T03:17:08.560"
-    },
-    "CVE-2026-114560": {
-      "severity": "HIGH",
-      "published": "2026-11-12T03:17:08.700"
-    },
-    "CVE-2026-114561": {
-      "severity": "HIGH",
-      "published": "2026-11-12T03:17:08.843"
-    },
-    "CVE-2026-114562": {
-      "severity": "HIGH",
-      "published": "2026-11-12T03:17:08.980"
-    },
-    "CVE-2026-114563": {
-      "severity": "HIGH",
-      "published": "2026-11-12T03:17:09.110"
-    },
-    "CVE-2026-114564": {
-      "severity": "HIGH",
-      "published": "2026-11-12T03:17:09.250"
-    },
-    "CVE-2026-114565": {
-      "severity": "HIGH",
-      "published": "2026-11-12T03:17:09.397"
-    },
-    "CVE-2026-114566": {
-      "severity": "HIGH",
-      "published": "2026-11-12T03:17:09.527"
-    },
-    "CVE-2026-114567": {
-      "severity": "HIGH",
-      "published": "2026-11-12T03:17:09.657"
-    },
-    "CVE-2026-114568": {
-      "severity": "HIGH",
-      "published": "2026-11-12T03:17:09.783"
-    },
-    "CVE-2026-114569": {
-      "severity": "HIGH",
-      "published": "2026-11-12T03:17:09.917"
-    },
-    "CVE-2026-118631": {
-      "severity": "LOW",
-      "published": "2026-11-12T03:17:10.057"
-    },
-    "CVE-2026-118632": {
-      "severity": "HIGH",
-      "published": "2026-11-12T03:17:10.190"
-    },
-    "CVE-2026-121741": {
-      "severity": "HIGH",
-      "published": "2026-11-12T03:17:10.323"
-    },
-    "CVE-2026-121742": {
-      "severity": "HIGH",
-      "published": "2026-11-12T03:17:10.447"
-    },
-    "CVE-2026-121743": {
-      "severity": "HIGH",
-      "published": "2026-11-12T03:17:10.600"
-    },
-    "CVE-2026-121744": {
-      "severity": "HIGH",
-      "published": "2026-11-12T03:17:10.763"
-    },
-    "CVE-2026-121752": {
-      "severity": "HIGH",
-      "published": "2026-11-12T03:17:10.907"
-    },
-    "CVE-2026-121753": {
-      "severity": "HIGH",
-      "published": "2026-11-12T03:17:11.093"
-    },
-    "CVE-2026-122044": {
-      "severity": "HIGH",
-      "published": "2026-11-12T03:17:11.247"
-    },
-    "CVE-2026-126795": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T03:17:11.400"
-    },
-    "CVE-2026-126957": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T03:17:11.617"
-    },
-    "CVE-2026-13269": {
-      "severity": "HIGH",
-      "published": "2026-11-12T03:17:11.777"
-    },
-    "CVE-2026-13270": {
-      "severity": "HIGH",
-      "published": "2026-11-12T03:17:11.913"
-    },
-    "CVE-2026-111433": {
-      "severity": "HIGH",
-      "published": "2026-11-12T04:17:17.160"
-    },
-    "CVE-2026-111434": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T04:17:17.327"
-    },
-    "CVE-2026-111435": {
-      "severity": "HIGH",
-      "published": "2026-11-12T04:17:17.483"
-    },
-    "CVE-2026-111436": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T04:17:17.630"
-    },
-    "CVE-2026-117687": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T04:17:17.783"
-    },
-    "CVE-2026-124993": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T04:17:17.937"
-    },
-    "CVE-2026-13656": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T04:17:18.217"
-    },
-    "CVE-2026-13672": {
-      "severity": "HIGH",
-      "published": "2026-11-12T04:17:18.343"
-    },
-    "CVE-2026-15198": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T04:17:18.473"
-    },
-    "CVE-2026-15201": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T04:17:18.603"
-    },
-    "CVE-2026-16550": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T04:17:18.730"
-    },
-    "CVE-2026-18596": {
-      "severity": "HIGH",
-      "published": "2026-11-12T04:17:18.880"
-    },
-    "CVE-2026-18633": {
-      "severity": "HIGH",
-      "published": "2026-11-12T04:17:19.007"
-    },
-    "CVE-2026-18792": {
-      "severity": "HIGH",
-      "published": "2026-11-12T04:17:19.127"
-    },
-    "CVE-2026-19048": {
-      "severity": "HIGH",
-      "published": "2026-11-12T04:17:19.253"
-    },
-    "CVE-2026-19414": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T04:17:19.523"
-    },
-    "CVE-2026-19833": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T04:17:19.727"
-    },
-    "CVE-2026-74850": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T04:17:19.890"
-    },
-    "CVE-2026-74857": {
-      "severity": "HIGH",
-      "published": "2026-11-12T04:17:20.040"
-    },
-    "CVE-2026-75785": {
-      "severity": "HIGH",
-      "published": "2026-11-12T04:17:20.213"
-    },
-    "CVE-2026-76954": {
-      "severity": "CRITICAL",
-      "published": "2026-11-12T04:17:20.407"
-    },
-    "CVE-2026-77738": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T04:17:20.570"
-    },
-    "CVE-2026-81557": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T04:17:20.740"
-    },
-    "CVE-2026-81558": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T04:17:20.890"
-    },
-    "CVE-2026-81559": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T04:17:21.030"
-    },
-    "CVE-2026-81584": {
-      "severity": "HIGH",
-      "published": "2026-11-12T04:17:21.157"
-    },
-    "CVE-2026-85098": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T04:17:21.310"
-    },
-    "CVE-2026-85101": {
-      "severity": "HIGH",
-      "published": "2026-11-12T04:17:21.617"
-    },
-    "CVE-2026-86343": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T04:17:21.813"
-    },
-    "CVE-2026-87801": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T04:17:21.950"
-    },
-    "CVE-2026-88266": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T04:17:22.093"
-    },
-    "CVE-2026-92379": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T04:17:22.230"
-    },
-    "CVE-2026-101107": {
-      "severity": "HIGH",
-      "published": "2026-11-12T06:17:10.053"
-    },
-    "CVE-2026-106027": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T06:17:10.350"
-    },
-    "CVE-2026-110041": {
-      "severity": "LOW",
-      "published": "2026-11-12T06:17:10.863"
-    },
-    "CVE-2026-110072": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T06:17:10.983"
-    },
-    "CVE-2026-110959": {
-      "severity": "CRITICAL",
-      "published": "2026-11-12T06:17:11.100"
-    },
-    "CVE-2026-118421": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T06:17:11.700"
-    },
-    "CVE-2026-118531": {
-      "severity": "LOW",
-      "published": "2026-11-12T06:17:11.850"
-    },
-    "CVE-2026-118597": {
-      "severity": "HIGH",
-      "published": "2026-11-12T06:17:11.980"
-    },
-    "CVE-2026-119039": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T06:17:12.143"
-    },
-    "CVE-2026-119040": {
-      "severity": "HIGH",
-      "published": "2026-11-12T06:17:12.257"
-    },
-    "CVE-2026-121498": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T06:17:12.547"
-    },
-    "CVE-2026-122003": {
-      "severity": "HIGH",
-      "published": "2026-11-12T06:17:12.810"
-    },
-    "CVE-2026-123044": {
-      "severity": "HIGH",
-      "published": "2026-11-12T06:17:12.920"
-    },
-    "CVE-2026-123092": {
-      "severity": "HIGH",
-      "published": "2026-11-12T06:17:13.023"
-    },
-    "CVE-2026-124647": {
-      "severity": "HIGH",
-      "published": "2026-11-12T06:17:13.150"
-    },
-    "CVE-2026-124648": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T06:17:13.270"
-    },
-    "CVE-2026-124652": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T06:17:13.400"
-    },
-    "CVE-2026-124653": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T06:17:13.513"
-    },
-    "CVE-2026-124665": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T06:17:13.627"
-    },
-    "CVE-2026-124814": {
-      "severity": "CRITICAL",
-      "published": "2026-11-12T06:17:13.743"
-    },
-    "CVE-2026-124815": {
-      "severity": "CRITICAL",
-      "published": "2026-11-12T06:17:13.853"
-    },
-    "CVE-2026-124817": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T06:17:13.963"
-    },
-    "CVE-2026-76792": {
-      "severity": "HIGH",
-      "published": "2026-11-12T06:17:14.937"
-    },
-    "CVE-2026-113408": {
-      "severity": "LOW",
-      "published": "2026-11-12T07:16:45.597"
-    },
-    "CVE-2026-12507": {
-      "severity": "CRITICAL",
-      "published": "2026-11-12T07:16:46.750"
-    },
-    "CVE-2026-12591": {
-      "severity": "CRITICAL",
-      "published": "2026-11-12T07:16:47.260"
-    },
-    "CVE-2026-87772": {
-      "severity": "HIGH",
-      "published": "2026-11-12T07:16:47.580"
-    },
-    "CVE-2026-8331": {
-      "severity": "HIGH",
-      "published": "2026-11-12T07:16:47.963"
-    },
-    "CVE-2026-8332": {
-      "severity": "HIGH",
-      "published": "2026-11-12T07:16:48.747"
-    },
-    "CVE-2026-8333": {
-      "severity": "CRITICAL",
-      "published": "2026-11-12T07:16:49.413"
-    },
-    "CVE-2026-118855": {
-      "severity": "HIGH",
-      "published": "2026-11-12T08:16:39.930"
-    },
-    "CVE-2026-125836": {
-      "severity": "HIGH",
-      "published": "2026-11-12T08:16:41.267"
-    },
-    "CVE-2026-126991": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T08:16:41.480"
-    },
-    "CVE-2026-40820": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T08:16:41.760"
-    },
-    "CVE-2026-47832": {
-      "severity": "HIGH",
-      "published": "2026-11-12T08:16:41.947"
-    },
-    "CVE-2026-82292": {
-      "severity": "LOW",
-      "published": "2026-11-12T08:16:42.167"
-    },
-    "CVE-2026-110003": {
-      "severity": "CRITICAL",
-      "published": "2026-11-12T09:16:39.813"
-    },
-    "CVE-2026-126642": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T09:16:40.020"
-    },
-    "CVE-2026-90908": {
-      "severity": "CRITICAL",
-      "published": "2026-11-12T09:16:40.297"
-    },
-    "CVE-2026-106140": {
-      "severity": "HIGH",
-      "published": "2026-11-12T10:17:26.987"
-    },
-    "CVE-2026-118975": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T10:17:28.230"
-    },
-    "CVE-2026-124699": {
-      "severity": "HIGH",
-      "published": "2026-11-12T10:17:28.723"
-    },
-    "CVE-2026-127016": {
-      "severity": "CRITICAL",
-      "published": "2026-11-12T10:17:28.960"
-    },
-    "CVE-2026-76173": {
-      "severity": "HIGH",
-      "published": "2026-11-12T10:17:29.353"
-    },
-    "CVE-2026-124701": {
-      "severity": "HIGH",
-      "published": "2026-11-12T11:17:10.473"
-    },
-    "CVE-2026-124703": {
-      "severity": "HIGH",
-      "published": "2026-11-12T11:17:10.743"
-    },
-    "CVE-2026-124704": {
-      "severity": "HIGH",
-      "published": "2026-11-12T11:17:10.923"
-    },
-    "CVE-2026-126641": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T11:17:11.317"
-    },
-    "CVE-2026-126643": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T11:17:11.583"
-    },
-    "CVE-2026-126644": {
-      "severity": "LOW",
-      "published": "2026-11-12T11:17:11.770"
-    },
     "CVE-2026-114369": {
       "severity": "LOW",
       "published": "2026-11-12T12:18:19.057"
@@ -1724,14 +420,6 @@
     "CVE-2026-91007": {
       "severity": "HIGH",
       "published": "2026-11-12T16:19:21.250"
-    },
-    "CVE-2026-123765": {
-      "severity": "MEDIUM",
-      "published": "2026-11-12T10:17:28.523"
-    },
-    "CVE-2026-124023": {
-      "severity": "CRITICAL",
-      "published": "2026-11-12T11:17:10.253"
     },
     "CVE-2025-10698": {
       "severity": "MEDIUM",
@@ -57742,7 +56430,7 @@
       "published": "2026-12-05T13:18:22.207"
     },
     "CVE-2026-81149": {
-      "severity": "MEDIUM",
+      "severity": "HIGH",
       "published": "2026-12-05T13:18:22.363"
     },
     "CVE-2026-81150": {
@@ -82924,6 +81612,546 @@
     "CVE-2026-96517": {
       "severity": "HIGH",
       "published": "2026-12-11T17:20:59.783"
+    },
+    "CVE-2026-102352": {
+      "severity": "MEDIUM",
+      "published": "2026-12-11T22:18:13.893"
+    },
+    "CVE-2026-104782": {
+      "severity": "HIGH",
+      "published": "2026-12-11T22:18:14.193"
+    },
+    "CVE-2026-115755": {
+      "severity": "MEDIUM",
+      "published": "2026-12-11T22:18:15.060"
+    },
+    "CVE-2026-115874": {
+      "severity": "MEDIUM",
+      "published": "2026-12-11T22:18:15.390"
+    },
+    "CVE-2026-149038": {
+      "severity": "HIGH",
+      "published": "2026-12-11T22:18:18.767"
+    },
+    "CVE-2026-149166": {
+      "severity": "MEDIUM",
+      "published": "2026-12-11T22:18:18.967"
+    },
+    "CVE-2026-149916": {
+      "severity": "HIGH",
+      "published": "2026-12-11T22:18:19.610"
+    },
+    "CVE-2026-150127": {
+      "severity": "HIGH",
+      "published": "2026-12-11T22:18:20.823"
+    },
+    "CVE-2026-150284": {
+      "severity": "LOW",
+      "published": "2026-12-11T22:18:22.200"
+    },
+    "CVE-2026-150488": {
+      "severity": "LOW",
+      "published": "2026-12-11T22:18:22.640"
+    },
+    "CVE-2026-150489": {
+      "severity": "LOW",
+      "published": "2026-12-11T22:18:22.757"
+    },
+    "CVE-2026-62366": {
+      "severity": "HIGH",
+      "published": "2026-12-11T22:18:23.093"
+    },
+    "CVE-2026-63327": {
+      "severity": "MEDIUM",
+      "published": "2026-12-11T22:18:23.273"
+    },
+    "CVE-2026-63504": {
+      "severity": "HIGH",
+      "published": "2026-12-11T22:18:23.617"
+    },
+    "CVE-2026-63661": {
+      "severity": "MEDIUM",
+      "published": "2026-12-11T22:18:23.793"
+    },
+    "CVE-2026-63665": {
+      "severity": "MEDIUM",
+      "published": "2026-12-11T22:18:23.960"
+    },
+    "CVE-2026-86037": {
+      "severity": "CRITICAL",
+      "published": "2026-12-11T22:18:24.790"
+    },
+    "CVE-2026-97382": {
+      "severity": "HIGH",
+      "published": "2026-12-11T22:18:25.080"
+    },
+    "CVE-2026-97383": {
+      "severity": "MEDIUM",
+      "published": "2026-12-11T22:18:25.263"
+    },
+    "CVE-2026-97384": {
+      "severity": "NONE",
+      "published": "2026-12-11T22:18:25.397"
+    },
+    "CVE-2026-97386": {
+      "severity": "CRITICAL",
+      "published": "2026-12-11T22:18:25.660"
+    },
+    "CVE-2026-102288": {
+      "severity": "HIGH",
+      "published": "2026-12-11T23:17:46.913"
+    },
+    "CVE-2026-102348": {
+      "severity": "CRITICAL",
+      "published": "2026-12-11T23:17:48.247"
+    },
+    "CVE-2026-102689": {
+      "severity": "MEDIUM",
+      "published": "2026-12-11T23:17:48.413"
+    },
+    "CVE-2026-104197": {
+      "severity": "MEDIUM",
+      "published": "2026-12-11T23:17:48.737"
+    },
+    "CVE-2026-104783": {
+      "severity": "MEDIUM",
+      "published": "2026-12-11T23:17:48.923"
+    },
+    "CVE-2026-104784": {
+      "severity": "MEDIUM",
+      "published": "2026-12-11T23:17:49.090"
+    },
+    "CVE-2026-141544": {
+      "severity": "HIGH",
+      "published": "2026-12-11T23:17:49.850"
+    },
+    "CVE-2026-149023": {
+      "severity": "HIGH",
+      "published": "2026-12-11T23:17:50.207"
+    },
+    "CVE-2026-149154": {
+      "severity": "MEDIUM",
+      "published": "2026-12-11T23:17:50.393"
+    },
+    "CVE-2026-150285": {
+      "severity": "HIGH",
+      "published": "2026-12-11T23:17:50.583"
+    },
+    "CVE-2026-61787": {
+      "severity": "MEDIUM",
+      "published": "2026-12-11T23:17:53.753"
+    },
+    "CVE-2026-62261": {
+      "severity": "CRITICAL",
+      "published": "2026-12-11T23:17:53.947"
+    },
+    "CVE-2026-63347": {
+      "severity": "HIGH",
+      "published": "2026-12-11T22:18:23.450"
+    },
+    "CVE-2026-63463": {
+      "severity": "HIGH",
+      "published": "2026-12-11T23:17:54.280"
+    },
+    "CVE-2026-63484": {
+      "severity": "MEDIUM",
+      "published": "2026-12-11T23:17:54.727"
+    },
+    "CVE-2026-63485": {
+      "severity": "MEDIUM",
+      "published": "2026-12-11T23:17:54.980"
+    },
+    "CVE-2026-63487": {
+      "severity": "HIGH",
+      "published": "2026-12-11T23:17:55.183"
+    },
+    "CVE-2026-63488": {
+      "severity": "HIGH",
+      "published": "2026-12-11T23:17:55.420"
+    },
+    "CVE-2026-102338": {
+      "severity": "HIGH",
+      "published": "2026-12-11T23:17:47.907"
+    },
+    "CVE-2026-102343": {
+      "severity": "HIGH",
+      "published": "2026-12-11T22:18:12.730"
+    },
+    "CVE-2026-102347": {
+      "severity": "HIGH",
+      "published": "2026-12-11T23:17:48.080"
+    },
+    "CVE-2026-102648": {
+      "severity": "MEDIUM",
+      "published": "2026-12-11T22:18:14.020"
+    },
+    "CVE-2026-104785": {
+      "severity": "LOW",
+      "published": "2026-12-11T23:17:49.263"
+    },
+    "CVE-2026-104878": {
+      "severity": "HIGH",
+      "published": "2026-12-11T23:17:49.433"
+    },
+    "CVE-2026-115756": {
+      "severity": "HIGH",
+      "published": "2026-12-11T22:18:15.233"
+    },
+    "CVE-2026-150286": {
+      "severity": "HIGH",
+      "published": "2026-12-11T23:17:50.870"
+    },
+    "CVE-2026-150494": {
+      "severity": "HIGH",
+      "published": "2026-12-12T00:17:53.923"
+    },
+    "CVE-2026-150496": {
+      "severity": "HIGH",
+      "published": "2026-12-12T00:17:54.110"
+    },
+    "CVE-2026-63467": {
+      "severity": "MEDIUM",
+      "published": "2026-12-11T23:17:54.530"
+    },
+    "CVE-2026-77279": {
+      "severity": "CRITICAL",
+      "published": "2026-12-11T22:18:24.127"
+    },
+    "CVE-2026-86021": {
+      "severity": "HIGH",
+      "published": "2026-12-11T22:18:24.620"
+    },
+    "CVE-2026-97385": {
+      "severity": "NONE",
+      "published": "2026-12-11T22:18:25.530"
+    },
+    "CVE-2026-118866": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T01:17:08.610"
+    },
+    "CVE-2026-150138": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T01:17:09.830"
+    },
+    "CVE-2026-150139": {
+      "severity": "HIGH",
+      "published": "2026-12-12T01:17:10.017"
+    },
+    "CVE-2026-150504": {
+      "severity": "CRITICAL",
+      "published": "2026-12-12T01:17:10.210"
+    },
+    "CVE-2026-150505": {
+      "severity": "HIGH",
+      "published": "2026-12-12T01:17:10.433"
+    },
+    "CVE-2026-150506": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T01:17:10.660"
+    },
+    "CVE-2026-150507": {
+      "severity": "HIGH",
+      "published": "2026-12-12T01:17:10.827"
+    },
+    "CVE-2026-150508": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T01:17:11.000"
+    },
+    "CVE-2026-150509": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T01:17:11.183"
+    },
+    "CVE-2026-150510": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T01:17:11.377"
+    },
+    "CVE-2026-150511": {
+      "severity": "HIGH",
+      "published": "2026-12-12T01:17:11.560"
+    },
+    "CVE-2026-150512": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T01:17:11.733"
+    },
+    "CVE-2026-150513": {
+      "severity": "HIGH",
+      "published": "2026-12-12T01:17:11.923"
+    },
+    "CVE-2026-150514": {
+      "severity": "CRITICAL",
+      "published": "2026-12-12T01:17:12.117"
+    },
+    "CVE-2026-150515": {
+      "severity": "HIGH",
+      "published": "2026-12-12T01:17:12.300"
+    },
+    "CVE-2026-150516": {
+      "severity": "HIGH",
+      "published": "2026-12-12T01:17:12.480"
+    },
+    "CVE-2026-3886": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T01:17:12.663"
+    },
+    "CVE-2026-137118": {
+      "severity": "HIGH",
+      "published": "2026-12-12T04:17:28.343"
+    },
+    "CVE-2026-140024": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T04:17:28.533"
+    },
+    "CVE-2026-142131": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T04:17:28.730"
+    },
+    "CVE-2026-145345": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T04:17:29.277"
+    },
+    "CVE-2026-147720": {
+      "severity": "HIGH",
+      "published": "2026-12-12T04:17:29.480"
+    },
+    "CVE-2026-148824": {
+      "severity": "HIGH",
+      "published": "2026-12-12T04:17:29.680"
+    },
+    "CVE-2026-149596": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T04:17:29.880"
+    },
+    "CVE-2026-149866": {
+      "severity": "HIGH",
+      "published": "2026-12-12T04:17:30.070"
+    },
+    "CVE-2026-93391": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T04:17:30.280"
+    },
+    "CVE-2026-121384": {
+      "severity": "AWAITING_ANALYSIS",
+      "published": "2026-12-12T06:18:53.513"
+    },
+    "CVE-2026-121855": {
+      "severity": "AWAITING_ANALYSIS",
+      "published": "2026-12-12T06:18:53.670"
+    },
+    "CVE-2026-121856": {
+      "severity": "AWAITING_ANALYSIS",
+      "published": "2026-12-12T06:18:53.790"
+    },
+    "CVE-2026-125872": {
+      "severity": "AWAITING_ANALYSIS",
+      "published": "2026-12-12T06:18:54.287"
+    },
+    "CVE-2026-144398": {
+      "severity": "HIGH",
+      "published": "2026-12-12T06:18:54.747"
+    },
+    "CVE-2026-146735": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T06:18:55.063"
+    },
+    "CVE-2026-147718": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T06:18:55.440"
+    },
+    "CVE-2026-149593": {
+      "severity": "HIGH",
+      "published": "2026-12-12T06:18:58.603"
+    },
+    "CVE-2026-41435": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T06:18:59.090"
+    },
+    "CVE-2026-41436": {
+      "severity": "LOW",
+      "published": "2026-12-12T06:18:59.333"
+    },
+    "CVE-2026-41437": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T06:18:59.553"
+    },
+    "CVE-2026-41438": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T06:18:59.733"
+    },
+    "CVE-2026-41439": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T06:18:59.940"
+    },
+    "CVE-2026-41440": {
+      "severity": "LOW",
+      "published": "2026-12-12T06:19:00.853"
+    },
+    "CVE-2026-5744": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T06:19:01.147"
+    },
+    "CVE-2026-6425": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T06:19:01.357"
+    },
+    "CVE-2026-6502": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T06:19:01.550"
+    },
+    "CVE-2026-148716": {
+      "severity": "LOW",
+      "published": "2026-12-11T22:18:18.610"
+    },
+    "CVE-2026-149992": {
+      "severity": "AWAITING_ANALYSIS",
+      "published": "2026-12-12T00:17:53.120"
+    },
+    "CVE-2026-150287": {
+      "severity": "HIGH",
+      "published": "2026-12-12T07:17:43.140"
+    },
+    "CVE-2026-8246": {
+      "severity": "AWAITING_ANALYSIS",
+      "published": "2026-12-12T03:17:05.670"
+    },
+    "CVE-2025-8387": {
+      "severity": "CRITICAL",
+      "published": "2026-12-12T10:19:00.047"
+    },
+    "CVE-2026-11919": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T10:19:01.390"
+    },
+    "CVE-2026-123275": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T10:19:01.847"
+    },
+    "CVE-2026-130026": {
+      "severity": "LOW",
+      "published": "2026-12-12T10:19:02.060"
+    },
+    "CVE-2026-144121": {
+      "severity": "HIGH",
+      "published": "2026-12-12T10:19:02.323"
+    },
+    "CVE-2026-144123": {
+      "severity": "HIGH",
+      "published": "2026-12-12T10:19:02.523"
+    },
+    "CVE-2026-144166": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T10:19:02.707"
+    },
+    "CVE-2026-144169": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T10:19:02.883"
+    },
+    "CVE-2026-148654": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T10:19:03.083"
+    },
+    "CVE-2026-148655": {
+      "severity": "HIGH",
+      "published": "2026-12-12T10:19:03.263"
+    },
+    "CVE-2026-148658": {
+      "severity": "HIGH",
+      "published": "2026-12-12T10:19:03.440"
+    },
+    "CVE-2026-148661": {
+      "severity": "HIGH",
+      "published": "2026-12-12T10:19:03.623"
+    },
+    "CVE-2026-148750": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T10:19:03.790"
+    },
+    "CVE-2026-148816": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T10:19:03.970"
+    },
+    "CVE-2026-149777": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T10:19:04.150"
+    },
+    "CVE-2026-150288": {
+      "severity": "HIGH",
+      "published": "2026-12-12T10:19:04.347"
+    },
+    "CVE-2026-150415": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T10:19:04.623"
+    },
+    "CVE-2026-150553": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T10:19:04.817"
+    },
+    "CVE-2026-150555": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T10:19:04.997"
+    },
+    "CVE-2026-150556": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T10:19:05.173"
+    },
+    "CVE-2026-150561": {
+      "severity": "HIGH",
+      "published": "2026-12-12T10:19:05.360"
+    },
+    "CVE-2026-150568": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T10:19:05.540"
+    },
+    "CVE-2026-150569": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T10:19:05.720"
+    },
+    "CVE-2026-150570": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T10:19:05.947"
+    },
+    "CVE-2026-150600": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T10:19:06.130"
+    },
+    "CVE-2026-150601": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T10:19:06.383"
+    },
+    "CVE-2026-150602": {
+      "severity": "HIGH",
+      "published": "2026-12-12T10:19:06.563"
+    },
+    "CVE-2026-150603": {
+      "severity": "HIGH",
+      "published": "2026-12-12T10:19:06.777"
+    },
+    "CVE-2026-150604": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T10:19:06.993"
+    },
+    "CVE-2026-150605": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T10:19:07.197"
+    },
+    "CVE-2026-150606": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T10:19:07.400"
+    },
+    "CVE-2026-150607": {
+      "severity": "LOW",
+      "published": "2026-12-12T10:19:07.597"
+    },
+    "CVE-2026-150608": {
+      "severity": "HIGH",
+      "published": "2026-12-12T10:19:07.790"
+    },
+    "CVE-2026-92614": {
+      "severity": "HIGH",
+      "published": "2026-12-12T10:19:08.010"
+    },
+    "CVE-2026-96516": {
+      "severity": "MEDIUM",
+      "published": "2026-12-12T01:17:12.883"
     }
   }
 }
